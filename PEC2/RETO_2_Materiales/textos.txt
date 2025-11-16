@@ -1,0 +1,107 @@
+CONTENIDO DE TEXTO PARA LA WEB DE INTELIGENCIA ARTIFICIAL
+=========================================================
+
+Este archivo contiene todo el texto que necesitas para crear las páginas web.
+Puedes hacer copy-paste de cualquier sección.
+
+=========================================================
+PÁGINA 1: THE BRIGHT SIDE OF ARTIFICIAL INTELLIGENCE
+=========================================================
+
+
+The Bright Side of Artificial Intelligence
+
+Artificial Intelligence (AI) is one of the most powerful tools created by humans. It allows computers to learn from data, recognize patterns, and make decisions with little or no human help. From everyday tasks to global challenges, AI is helping us build a more efficient and connected world.
+
+The intersection of human creativity and artificial intelligence
+
+Smarter Everyday Life
+AI is already part of our daily routines. When you ask your phone for directions, when Netflix suggests a movie, or when Gmail filters spam — that's AI at work.
+
+These systems learn from your behavior to make your experience faster and more personal.
+
+Advancing Science and Medicine
+In healthcare, AI helps doctors detect diseases earlier and design better treatments.
+
+For example, machine learning models can analyze X-rays and identify signs of cancer faster than humans in some cases.
+
+AI also supports research in genetics, drug discovery, and public health monitoring.
+
+"Artificial Intelligence is not here to replace humans, but to amplify what we can achieve together."
+— Fei-Fei Li, Computer Scientist, Stanford University
+(https://en.wikipedia.org/wiki/Fei-Fei_Li?utm_source=chatgpt.com )
+
+Sustainability and Climate Action
+AI plays an important role in protecting the planet.
+
+It helps predict weather patterns, manage renewable energy, and monitor deforestation using satellite data.
+
+These technologies can make industries more efficient and reduce waste.
+
+Education and Accessibility
+AI-powered tools can translate text instantly, create subtitles, or even read text aloud — making information more accessible to people around the world.
+
+In classrooms, AI tutors can adapt lessons to each student's learning pace.
+
+Sources & References
+Artificial Intelligence for Sustainable Development (enlace de todo el texto: #)
+World Health Organization - AI in Health (enlace de todo el texto: #)
+MIT Technology Review - How AI is Changing Education (enlace de todo el texto: #)
+
+FOOTER:
+Header image: Image by rawpixel.com on Freepik
+© UOC - All rights reserved
+
+=========================================================
+PÁGINA 2: THE DARK SIDE OF ARTIFICIAL INTELLIGENCE
+=========================================================
+
+The Dark Side of Artificial Intelligence
+
+While AI offers many benefits, it also brings serious challenges. If not used responsibly, it can harm privacy, fairness, and even democracy. Understanding these risks is essential to ensure technology serves people — not the other way around.
+
+The complex ethical landscape of artificial intelligence
+
+Bias and Discrimination
+AI systems learn from data, but data often reflect human biases.
+
+For example, facial recognition systems have been shown to work less accurately for people with darker skin tones.
+
+If these systems are used in hiring, policing, or credit decisions, they can unfairly disadvantage certain groups.
+
+Privacy and Surveillance
+Many AI applications rely on collecting large amounts of personal information.
+
+When data is not properly protected, it can lead to surveillance or misuse.
+
+Smart devices and social media platforms often know more about us than we realize.
+
+Misinformation and Deepfakes
+AI can create realistic fake images, videos, or voices — known as deepfakes.
+
+While this technology can be entertaining, it can also spread false information, damage reputations, or influence elections.
+
+It's becoming harder to tell what's real and what's not online.
+
+Job Loss and Economic Impact
+Automation powered by AI may replace some jobs, especially repetitive or routine ones.
+
+While new roles will appear, the transition can be difficult for workers who need new skills.
+
+This creates an urgent need for education and fair labor policies.
+
+The Need for Ethical Guidelines
+To reduce risks, governments and organizations are developing AI ethics frameworks.
+
+These include principles like:
+
+✓ Transparency (knowing how AI makes decisions)
+✓ Fairness (avoiding discrimination)
+✓ Accountability (responsibility for AI actions)
+✓ Human oversight (keeping humans in control)
+
+International efforts, such as the EU AI Act and UNESCO's AI Ethics Recommendations, aim to ensure that AI respects human rights.
+
+FOOTER:
+Header image: Image by freepik
+© UOC - All rights reserved

@@ -1,0 +1,66 @@
+PALETA DE COLORES, SOMBREADOS Y DEGRADADOS
+=========================================
+
+Este archivo contiene todos los colores, efectos de sombra y degradados utilizados en la web.
+
+=========================================
+COLORES PRINCIPALES
+=========================================
+
+COLORES SÓLIDOS:
+- #333           (Gris oscuro - Texto principal)
+- #2c3e50        (Azul muy oscuro - Header y Footer)
+- #3498db        (Azul principal - Enlaces y detalles)
+- #667eea        (Azul claro - Degradados)
+- #764ba2        (Violeta - Degradados)
+- #e9ecef        (Gris claro - Fondo secciones alternas - ACTUALIZADO)
+- white          (Blanco - Fondo principal, texto, enlaces blancos)
+- rgba(255, 255, 255, 0.3)   (comillas,enlace blockquote, linea footer)
+
+=========================================
+DEGRADADOS (GRADIENTS)
+=========================================
+
+DEGRADADO PRINCIPAL (Fondo del body, hero y blockquote):
+135deg, colores: #667eea - #764ba2
+
+DEGRADADO LÍNEA HERO Y DECORATIVA (Bajo títulos):
+90deg, colores: #3498db, #667eea, #764ba2
+
+
+=========================================
+COLORES CON TRANSPARENCIA (RGBA)
+=========================================
+
+SOMBRAS Y OVERLAYS:
+- rgba(0, 0, 0, 0.2)     (Sombra estándar para todos los elementos)
+- rgba(0, 0, 0, 0.7)     (Fondo caption imagen clara)
+- rgba(255,255,255,0.5)  (Fondo caption imagen oscura)
+
+EFECTOS DE HOVER Y ESTADOS :
+- rgba(255, 255, 255, 0.1)   (Hover navegación)
+
+=========================================
+SOMBRAS
+=========================================
+
+SOMBRA SUAVE:
+- 0 4px 16px rgba(0, 0, 0, 0.2);    (Contenedor, header, referencias)
+- 0 -4px 16px rgba(0, 0, 0, 0.2);   (Footer)
+
+SOMBRA MEDIA:
+- 0 8px 24px rgba(0, 0, 0, 0.2);    (Navegación hover, imagen hero, referencias hover)
+
+SOMBRA DESTACADA:
+- 0 16px 32px rgba(0, 0, 0, 0.2);   (Blockquote)
+
+SOMBRA ESTÁNDAR PARA TEXTO HERO:
+2px 2px 4px rgba(0, 0, 0, 0.2);    (título y descripción)
+
+=========================================
+BORDES Y RADIO
+=========================================
+
+BORDER-RADIUS (SIMPLIFICADO):
+- 16px   (Elementos normales - contenedor, imágenes, caption, referencias)  
+- 24px   (Elementos especiales - navegación, blockquote)
